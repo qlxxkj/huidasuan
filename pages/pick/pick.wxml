@@ -96,6 +96,7 @@
 
   <button class="btn" bindtap="savePick">保存选品记录</button>
   <button class="btn btn-ghost" style="margin-top:16rpx;" bindtap="viewHistory">查看我的选品</button>
+  <button class="btn btn-plain" style="margin-top:16rpx;" open-type="share">分享给好友</button>
   <view class="hint" style="text-align:center;margin-top:12rpx;">评分数据为演示基准，实际请结合最新市场数据判断。</view>
 
   <!-- 评分规则弹层 -->
